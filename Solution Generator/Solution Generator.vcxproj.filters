@@ -15,18 +15,18 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Desktop\WORKING Wublin_project\Wublin_Calculator\main.cpp">
+    <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\Desktop\WORKING Wublin_project\Wublin_Calculator\wublin.cpp">
+    <ClCompile Include="wublin.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\Desktop\WORKING Wublin_project\Wublin_Calculator\json.hpp">
+    <ClInclude Include="json.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\..\..\Desktop\WORKING Wublin_project\Wublin_Calculator\wublin.h">
+    <ClInclude Include="wublin.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

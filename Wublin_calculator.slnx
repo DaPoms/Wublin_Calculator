@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Solution Generator/Solution Generator.vcxproj" Id="ce22b60d-088f-4c9b-8193-e1078b214fa3" />
+  <Project Path="Solution Uploader To Database/Solution Uploader To Database.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="7b6b6798-39d9-4bbe-b50b-386858163cc3">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+</Solution>
